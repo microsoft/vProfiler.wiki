@@ -121,10 +121,9 @@ engineers can add their own plugins to automate the debugging processes
 that they frequently perform.
 
 ![A design including a list of plugin programs and
-scripts.](design.png){#fig:plugin-list width="\\linewidth"}
+scripts.](design.png)
 
-The design outlined in Figure [1](#fig:plugin-list){reference-type="ref"
-reference="fig:plugin-list"} includes a vProfiler engine that would read
+The design outlined above includes a vProfiler engine that would read
 a list of plugin metadata and run each plugin with the correct program
 and options. The user would invoke vProfiler and the engine would run
 all the appropriate plugins.
